@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>井字棋游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 主菜单 -->
+    <div id="mainMenu" class="menu">
+        <h1 class="title">井字棋</h1>
+        <div class="menu-buttons">
+            <button id="playerVsPlayer" class="menu-btn">玩家对战</button>
+            <button id="playerVsAI" class="menu-btn">人机对战</button>
+        </div>
+    </div>
+
+    <!-- 剪刀石头布选择界面 -->
+    <div id="rpsMenu" class="menu hidden">
+        <h2 class="subtitle">选择：剪刀、石头、布</h2>
+        <div class="rps-buttons">
+            <button id="rock" class="rps-btn">🪨 石头</button>
+            <button id="paper" class="rps-btn">📄 布</button>
+            <button id="scissors" class="rps-btn">✂️ 剪刀</button>
+        </div>
+        <div id="rpsResult" class="rps-result"></div>
+    </div>
+
+    <!-- 游戏界面 -->
+    <div id="gameBoard" class="hidden">
+        <div class="game-header">
+            <div class="player-info">
+                <div class="player" id="player1">
+                    <span class="symbol">○</span>
+                    <span class="player-name">玩家1</span>
+                    <span class="turn-indicator" id="turn1"></span>
+                </div>
+                <div class="vs">VS</div>
+                <div class="player" id="player2">
+                    <span class="symbol">×</span>
+                    <span class="player-name">玩家2</span>
+                    <span class="turn-indicator" id="turn2"></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="board">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <div id="gameResult" class="game-result hidden">
+            <div class="result-message"></div>
+            <div class="result-buttons">
+                <button id="restartBtn" class="result-btn">继续游戏</button>
+                <button id="quitBtn" class="result-btn">关闭程序</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

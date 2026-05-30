@@ -1,0 +1,14 @@
+node_modules/
+build/
+.gradle/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+.capacitor/
+android/.gradle/
+android/app/build/
+android/.idea/
+android/local.properties
+*.iml

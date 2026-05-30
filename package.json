@@ -1,0 +1,20 @@
+{
+  "name": "tic-tac-toe",
+  "version": "1.0.0",
+  "description": "井字棋游戏 - Android APK",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Web app ready for Capacitor'",
+    "android": "npx cap sync android && npx cap open android",
+    "build:android": "npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "keywords": ["tic-tac-toe", "game", "capacitor"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/cli": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  }
+}
